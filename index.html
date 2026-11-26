@@ -1,67 +1,528 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SimuVector-TIC | Proyecto integrador</title>
-  <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto integrador SimuVector-TIC de Ingeniería en Tecnologías de la Información y Comunicaciones.">
+    <title>SimuVector-TIC | Proyecto integrador</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
-  <header>
-    <h1>SimuVector-TIC</h1>
-    <p>Proyecto integrador · Ingeniería en TIC · Primer semestre · Grupo 1B</p>
-  </header>
 
-  <main>
-    <section>
-      <h2>Objetivo</h2>
-      <p>Desarrollar y documentar en Java las soluciones de los dos problemas asignados, verificar sus resultados mediante pruebas manuales y presentar el trabajo realizado por el equipo.</p>
-    </section>
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>SimuVector-TIC</h1>
+        <p>
+            Sistema de Cálculo Geométrico-Vectorial y Evaluador
+            de Impuestos Tecnológicos mediante Operaciones Lógicas
+        </p>
+        <p>Ingeniería en Tecnologías de la Información y Comunicaciones · Primer semestre · Grupo 1B</p>
+    </header>
 
-    <section>
-      <h2>Problemática</h2>
-      <p>En esta sección se describirán los problemas asignados, las necesidades que atienden y los aspectos que se resolverán mediante los programas.</p>
-    </section>
+    <main>
 
-    <section>
-      <h2>Metodología</h2>
-      <p>El equipo organizará el trabajo mediante tareas, ramas y Pull Requests. Cada solución se documentará y se comprobará con diez casos de prueba manuales.</p>
-    </section>
+        <!-- RESUMEN EJECUTIVO -->
+        <section id="resumen">
+            <h2>Resumen ejecutivo</h2>
 
-    <section>
-      <h2>Integrantes</h2>
-      <p>Completar matrículas, correos, fotografías formales y enlaces a las páginas personales de GitHub Pages.</p>
-      <table>
-        <thead><tr><th>Nombre</th><th>Matrícula</th><th>Correo</th><th>Fotografía</th><th>Página personal</th></tr></thead>
-        <tbody>
-          <tr><td>Francisco Xavier Herminio Agreda</td><td>Por completar</td><td>260110238@itsoeh.edu.mx</td><td>Por agregar</td><td><a href="https://github.com/260110238-hash">GitHub</a></td></tr>
-          <tr><td>Mario García Ortiz</td><td>Por completar</td><td>Por completar</td><td>Por agregar</td><td>Por publicar</td></tr>
-          <tr><td>Jorgue Luis Alvarado Sanchez</td><td>Por completar</td><td>Por completar</td><td>Por agregar</td><td>Por publicar</td></tr>
-          <tr><td>Aldo Gael Cruz Jimenez</td><td>Por completar</td><td>Por completar</td><td>Por agregar</td><td>Por publicar</td></tr>
-        </tbody>
-      </table>
-    </section>
+            <p>
+                El proyecto integrador SimuVector-TIC consiste en el desarrollo
+                de un programa en Java que reúne procedimientos matemáticos
+                y operaciones lógicas en una sola aplicación.
+            </p>
 
-    <section>
-      <h2>Análisis de resultados</h2>
-      <p>Se completará después de ejecutar y comparar los diez casos de prueba de cada problema.</p>
-    </section>
+            <p>
+                El sistema cuenta con dos módulos: uno destinado a calcular
+                incrementos y magnitudes de vectores entre dos puntos del
+                plano cartesiano, y otro enfocado en determinar los impuestos
+                aplicables a equipos tecnológicos mediante condiciones lógicas.
+            </p>
 
-    <section>
-      <h2>Conclusión</h2>
-      <p>Se redactará con base en los resultados comprobados de ambos programas.</p>
-    </section>
+            <p>
+                Su elaboración permite aplicar los conocimientos de Cálculo
+                Diferencial, Matemáticas Discretas, Fundamentos de Programación,
+                Taller de Ética y Fundamentos de Investigación.
+            </p>
+        </section>
 
-    <section>
-      <h2>Documentación y entregables</h2>
-      <ul>
-        <li><a href="problemas/problema-1/README.md">Documentación del problema 1</a></li>
-        <li><a href="problemas/problema-2/README.md">Documentación del problema 2</a></li>
-        <li><a href="TAREAS.md">Registro de tareas</a></li>
-        <li><a href="presentacion/presentacion.pdf">Presentación final</a></li>
-      </ul>
-    </section>
-  </main>
-  <footer><p>SimuVector-TIC · Proyecto integrador de primer semestre</p></footer>
+        <!-- INTRODUCCIÓN -->
+        <section id="introduccion">
+            <h2>Introducción</h2>
+
+            <p>
+                La programación es una herramienta que permite resolver
+                problemas mediante procesos automatizados, facilitando
+                la realización de operaciones matemáticas y la toma de decisiones.
+            </p>
+
+            <p>
+                A partir de esta idea surge SimuVector-TIC, un proyecto que
+                busca integrar los conocimientos adquiridos durante el primer
+                semestre de Ingeniería en Tecnologías de la Información
+                y Comunicaciones.
+            </p>
+
+            <p>
+                El programa está desarrollado en Java y cuenta con dos módulos
+                principales: el cálculo geométrico-vectorial y la evaluación
+                de impuestos mediante lógica proposicional.
+            </p>
+
+            <p>
+                Asimismo, se utiliza el modelo de las seis D como guía para
+                organizar el desarrollo del proyecto, desde la identificación
+                del problema hasta la documentación.
+            </p>
+        </section>
+
+        <!-- PLANTEAMIENTO DEL PROBLEMA -->
+        <section id="problematica">
+            <h2>Planteamiento del problema</h2>
+
+            <p>
+                La realización manual de operaciones matemáticas y evaluaciones
+                lógicas puede ocasionar errores y consumir tiempo,
+                especialmente cuando se requiere repetir los procedimientos.
+            </p>
+
+            <p>
+                Ante esta situación, se plantea desarrollar una aplicación
+                que facilite dos actividades: calcular los incrementos y la
+                distancia entre dos puntos del plano cartesiano, y determinar
+                el porcentaje de impuesto de un equipo tecnológico según las
+                condiciones del comprador y del producto.
+            </p>
+
+            <h3>Pregunta de investigación</h3>
+
+            <p>
+                ¿Cómo desarrollar un programa en Java que permita automatizar
+                cálculos geométricos-vectoriales y evaluar condiciones lógicas
+                para determinar los impuestos correspondientes a equipos tecnológicos?
+            </p>
+        </section>
+
+        <!-- SOLUCIÓN PROPUESTA -->
+        <section id="solucion">
+            <h2>Solución propuesta</h2>
+
+            <p>
+                Crear SimuVector-TIC, una aplicación organizada mediante
+                un menú principal que permita acceder a los dos módulos
+                y obtener resultados de manera automática.
+            </p>
+
+            <div class="modulos">
+
+                <article>
+                    <h3>Módulo geométrico-vectorial</h3>
+                    <p>
+                        Permite ingresar las coordenadas de dos puntos
+                        del plano cartesiano, calcular los incrementos
+                        en X y Y, y obtener la magnitud del vector.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Módulo financiero-lógico</h3>
+                    <p>
+                        Permite ingresar el costo de un equipo tecnológico,
+                        evaluar si el comprador es estudiante acreditado
+                        y comprobar si el equipo pertenece al catálogo
+                        educativo para determinar el impuesto correspondiente.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- JUSTIFICACIÓN -->
+        <section id="justificacion">
+            <h2>Justificación</h2>
+
+            <p>
+                El desarrollo de SimuVector-TIC es importante porque permite
+                aplicar los conocimientos de diferentes asignaturas
+                en una misma solución tecnológica.
+            </p>
+
+            <p>
+                El módulo geométrico-vectorial facilita la obtención de
+                desplazamientos y distancias mediante fórmulas matemáticas,
+                mientras que el módulo financiero-lógico utiliza proposiciones
+                booleanas para evaluar condiciones y determinar porcentajes
+                de impuestos.
+            </p>
+
+            <p>
+                Además, la programación en Java fortalece habilidades como
+                el razonamiento lógico, la solución de problemas y el manejo
+                de estructuras de control.
+            </p>
+        </section>
+
+        <!-- OBJETIVOS -->
+        <section id="objetivos">
+            <h2>Objetivos</h2>
+
+            <h3>Objetivo general</h3>
+
+            <p>
+                Desarrollar un programa en Java que integre cálculos
+                geométricos-vectoriales y operaciones de lógica proposicional
+                para automatizar procedimientos matemáticos y evaluar
+                los impuestos aplicables a equipos tecnológicos.
+            </p>
+
+            <h3>Objetivos específicos</h3>
+
+            <ol>
+                <li>Identificar los problemas y requisitos de los dos módulos.</li>
+                <li>Aplicar fórmulas matemáticas para calcular incrementos y magnitudes vectoriales.</li>
+                <li>Utilizar proposiciones lógicas para evaluar las condiciones del sistema.</li>
+                <li>Diseñar y programar la solución mediante el lenguaje Java.</li>
+                <li>Comprobar el funcionamiento del programa y documentar sus resultados.</li>
+            </ol>
+        </section>
+
+        <!-- ALCANCE Y LIMITACIONES -->
+        <section id="alcance">
+            <h2>Alcance y limitaciones</h2>
+
+            <h3>Alcance</h3>
+
+            <p>El programa permite:</p>
+
+            <ul>
+                <li>Ingresar las coordenadas de dos puntos.</li>
+                <li>Calcular los incrementos en X y Y.</li>
+                <li>Obtener la magnitud del vector.</li>
+                <li>Ingresar el costo de un equipo tecnológico.</li>
+                <li>Evaluar si el comprador es estudiante acreditado.</li>
+                <li>Comprobar si el equipo pertenece al catálogo educativo.</li>
+                <li>Determinar el porcentaje de impuesto correspondiente.</li>
+                <li>Mostrar el monto del impuesto y el total a pagar.</li>
+            </ul>
+
+            <h3>Limitaciones</h3>
+
+            <p>
+                El sistema trabaja únicamente con las fórmulas y condiciones
+                establecidas para el proyecto. Su funcionamiento depende
+                de los datos ingresados por el usuario y de las reglas
+                programadas. No contempla la actualización automática
+                de disposiciones fiscales ni la conexión con sistemas externos.
+            </p>
+        </section>
+
+        <!-- MARCO TEÓRICO -->
+        <section id="marco-teorico">
+            <h2>Marco teórico</h2>
+
+            <p>
+                El proyecto integra conocimientos matemáticos, lógicos
+                y computacionales que permiten desarrollar los dos módulos
+                del sistema.
+            </p>
+
+            <h3>Cálculo Diferencial</h3>
+
+            <p>
+                Se utilizan conceptos del plano cartesiano, incrementos
+                en los ejes coordenados y magnitud de un vector para
+                determinar la distancia entre dos puntos.
+            </p>
+
+            <ul>
+                <li>Incremento en X: ΔX = x₂ − x₁.</li>
+                <li>Incremento en Y: ΔY = y₂ − y₁.</li>
+                <li>Magnitud: √((ΔX)² + (ΔY)²).</li>
+            </ul>
+
+            <h3>Matemáticas Discretas</h3>
+
+            <p>
+                Se aplican proposiciones lógicas y valores booleanos
+                para representar las condiciones del sistema:
+            </p>
+
+            <ul>
+                <li>p: el comprador es estudiante acreditado.</li>
+                <li>q: el equipo pertenece al catálogo educativo.</li>
+            </ul>
+
+            <p>
+                Estas condiciones permiten establecer decisiones
+                mediante operadores lógicos.
+            </p>
+
+            <h3>Fundamentos de Programación</h3>
+
+            <p>
+                Se utiliza Java para desarrollar el programa mediante
+                variables, operadores aritméticos, valores booleanos,
+                estructuras condicionales y ciclos de repetición.
+            </p>
+
+            <h3>Taller de Ética</h3>
+
+            <p>
+                Se consideran principios como la responsabilidad,
+                honestidad y transparencia en el manejo de la información
+                y en la presentación de resultados.
+            </p>
+
+            <h3>Fundamentos de Investigación</h3>
+
+            <p>
+                Se aplican procedimientos de investigación documental,
+                organización de información y consulta de fuentes
+                para sustentar el desarrollo del proyecto.
+            </p>
+        </section>
+
+        <!-- METODOLOGÍA -->
+        <section id="metodologia">
+            <h2>Metodología: modelo de las seis D</h2>
+
+            <p>
+                Para organizar el desarrollo de SimuVector-TIC se utiliza
+                el modelo de las seis D, que permite dividir el trabajo
+                en etapas y facilitar la solución del problema.
+            </p>
+
+            <div class="etapas">
+
+                <article>
+                    <h3>1. Definición</h3>
+                    <p>
+                        Identificar las necesidades y establecer el problema.
+                        Esta etapa permitió determinar el propósito del proyecto
+                        y sus funciones principales.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>2. Descripción y análisis</h3>
+                    <p>
+                        Reconocer las entradas, procesos y salidas del sistema,
+                        identificando los datos que necesita ingresar el usuario
+                        y los resultados que se esperan obtener.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>3. Diseño</h3>
+                    <p>
+                        Establecer la estructura, los módulos y los procedimientos
+                        que se utilizarán para realizar los cálculos
+                        y las operaciones lógicas.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>4. Desarrollo</h3>
+                    <p>
+                        Elaborar el código fuente mediante Java, utilizando
+                        variables, operadores, condiciones y ciclos
+                        para construir las funciones del sistema.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>5. Depuración</h3>
+                    <p>
+                        Revisar el código, identificar posibles errores
+                        y realizar las correcciones necesarias para mejorar
+                        el funcionamiento del programa.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>6. Documentación</h3>
+                    <p>
+                        Registrar el proceso de trabajo, describir las
+                        herramientas utilizadas y presentar el funcionamiento
+                        y los resultados de SimuVector-TIC.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- INTEGRANTES -->
+        <section id="integrantes">
+            <h2>Integrantes del equipo</h2>
+
+            <p>
+                Equipo de desarrollo del proyecto integrador SimuVector-TIC.
+            </p>
+
+            <div class="integrantes">
+
+                <!-- INTEGRANTE 1 -->
+                <article class="integrante">
+                    <!-- FOTO: guarda la imagen como francisco-xavier.jpg -->
+                    <img
+                        src="img/integrantes/francisco-xavier.jpg"
+                        alt="Fotografía de Francisco Xavier Herminio Agreda"
+                    >
+
+                    <h3>Francisco Xavier Herminio Agreda</h3>
+                    <p><strong>Matrícula:</strong> 260110238</p>
+                    <p>
+                        <strong>Correo:</strong>
+                        <a href="mailto:260110238@itsoeh.edu.mx">
+                            260110238@itsoeh.edu.mx
+                        </a>
+                    </p>
+                    <a href="https://github.com/260110238-hash" target="_blank" rel="noopener noreferrer">
+                        Perfil de GitHub
+                    </a>
+                    <p><strong>Página personal:</strong> Por publicar</p>
+                </article>
+
+                <!-- INTEGRANTE 2 -->
+                <article class="integrante">
+                    <!-- FOTO: guarda la imagen como mario-garcia.jpg -->
+                    <img
+                        src="img/integrantes/mario-garcia.jpg"
+                        alt="Fotografía de Mario García Ortiz"
+                    >
+
+                    <h3>Mario García Ortiz</h3>
+                    <p><strong>Matrícula:</strong> 260110644</p>
+                    <p>
+                        <strong>Correo:</strong>
+                        <a href="mailto:260110644@itsoeh.edu.mx">
+                            260110644@itsoeh.edu.mx
+                        </a>
+                    </p>
+                    <a href="https://github.com/mario549L" target="_blank" rel="noopener noreferrer">
+                        Perfil de GitHub
+                    </a>
+                    <p><strong>Página personal:</strong> Por publicar</p>
+                </article>
+
+                <!-- INTEGRANTE 3 -->
+                <article class="integrante">
+                    <!-- FOTO: guarda la imagen como jorge-luis.jpg -->
+                    <img
+                        src="img/integrantes/jorge-luis.jpg"
+                        alt="Fotografía de Jorge Luis Alvarado Sánchez"
+                    >
+
+                    <h3>Jorge Luis Alvarado Sánchez</h3>
+                    <p><strong>Matrícula:</strong> 260110273</p>
+                    <p>
+                        <strong>Correo:</strong>
+                        <a href="mailto:260110273@itsoeh.edu.mx">
+                            260110273@itsoeh.edu.mx
+                        </a>
+                    </p>
+                    <a href="https://github.com/jorge-00714" target="_blank" rel="noopener noreferrer">
+                        Perfil de GitHub
+                    </a>
+                    <p><strong>Página personal:</strong> Por publicar</p>
+                </article>
+
+                <!-- INTEGRANTE 4 -->
+                <article class="integrante">
+                    <!-- FOTO: guarda la imagen como aldo-gael.jpg -->
+                    <img
+                        src="img/integrantes/aldo-gael.jpg"
+                        alt="Fotografía de Aldo Gael Cruz Jiménez"
+                    >
+
+                    <h3>Aldo Gael Cruz Jiménez</h3>
+                    <p><strong>Matrícula:</strong> 260110694</p>
+                    <p>
+                        <strong>Correo:</strong>
+                        <a href="mailto:260110694@itsoeh.edu.mx">
+                            260110694@itsoeh.edu.mx
+                        </a>
+                    </p>
+                    <p><strong>GitHub:</strong> Por completar</p>
+                    <p><strong>Página personal:</strong> Por publicar</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONCLUSIONES -->
+        <section id="conclusiones">
+            <h2>Conclusiones</h2>
+
+            <p>
+                El proyecto SimuVector-TIC representa una oportunidad
+                para aplicar los conocimientos adquiridos durante el
+                primer semestre de Ingeniería en Tecnologías de la
+                Información y Comunicaciones.
+            </p>
+
+            <p>
+                Mediante su desarrollo se relacionan las matemáticas,
+                la lógica proposicional y la programación para construir
+                una herramienta que facilite diferentes procedimientos.
+            </p>
+
+            <p>
+                Asimismo, el modelo de las seis D permite organizar
+                las actividades de manera ordenada, desde la identificación
+                del problema hasta la documentación final.
+            </p>
+
+            <p>
+                En conclusión, este trabajo demuestra la importancia
+                de integrar distintas áreas del conocimiento para
+                desarrollar soluciones tecnológicas y fortalecer
+                las habilidades necesarias en la formación de futuros
+                ingenieros en TIC.
+            </p>
+        </section>
+
+        <!-- DOCUMENTACIÓN Y ENTREGABLES -->
+        <section id="documentacion">
+            <h2>Documentación y entregables</h2>
+
+            <ul>
+                <li>
+                    <a href="problemas/problema-1/README.md">
+                        Documentación del problema 1
+                    </a>
+                </li>
+
+                <li>
+                    <a href="problemas/problema-2/README.md">
+                        Documentación del problema 2
+                    </a>
+                </li>
+
+                <li>
+                    <a href="TAREAS.md">
+                        Registro de tareas del equipo
+                    </a>
+                </li>
+
+                <li>
+                    <a href="presentacion/presentacion.pdf">
+                        Presentación final
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>SimuVector-TIC · Proyecto integrador de primer semestre</p>
+        <p>Ingeniería en Tecnologías de la Información y Comunicaciones</p>
+        <p>ITSOEH · Grupo 1B</p>
+    </footer>
+
 </body>
 </html>
+
